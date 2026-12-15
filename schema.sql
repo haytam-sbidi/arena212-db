@@ -1,39 +1,5 @@
--- Table jeux (
---   id integer (primary key);
---   title varchar (unique,not null);
---   genre varchar (not null);
---   plateform varchar;
--- );
-
--- Table joueurs (
---   id integer (primary key);
---   pseudo varchar (unique,not null);
---   nom_complet varchar (not null) ;
---   email varchar (unique,not null);
---   ville varchar (not null);
---   date_de_naissance date;
---   date_dinscription timestamp;
--- );
-
--- Table tournois (
---   id integer (primary key);
---   nom varchar (not null);
---   id_jeux integer;
---   ville varchar (not null);
---   date_de_tournois date;
---   prize_pool integer (not null, default: 0);
---   statut varchar (not null, default: "a_venir");
--- )
-
--- table inscriptions(
---   joueur varchar (not null)
---   tournoi varchar (not null)
---   date_inscription timestamp
---   classement_finale integer 
---   points_gagnée integer (not null, default: 0)
--- )
-
 USE arena212-db;
+
 CREATE TABLE jeux(
   id INT AUTO_INCREMENT PRIMARY KEY;
   title VARCHAR(255) NOT NULL UNIQUE;
