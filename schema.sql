@@ -25,7 +25,7 @@ CREATE TABLE tournois(
   date_de_tournois DATE NOT NULL;
   prize_pool INT NOT NULL DEFAULT: 0 CHECK(prize_pool>=0);
   statut ENUM("avenir", "encours" , "termine") DEFAULT 'avenir';
-  foreign KEY (id_jeu)
+  foreign KEY (id_jeux)
     REFERENCES jeux(id)
     ON DELETE RESTRICT
 );
@@ -35,7 +35,7 @@ CREATE TABLE inscriptions(
   tournoi_id INT NOT NULL,
   date_inscription DATETIME DEFAULT NOW() ,
   classement_final INT CHECK(classement_final >= 0),
-  point_gangnes INT NOT NULL CHECK(point_gangnes >= 0) DEFAULT 0 ,
+  points_gagnes INT NOT NULL CHECK(point_gangnes >= 0) DEFAULT 0 ,
   foreign KEY (joueur_id)
       REFERENCES joueurs(id)
       ON DELETE CASCADE,
